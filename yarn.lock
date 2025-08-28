@@ -3600,6 +3600,11 @@ react-native-edge-to-edge@1.6.0:
   resolved "https://registry.yarnpkg.com/react-native-edge-to-edge/-/react-native-edge-to-edge-1.6.0.tgz#2ba63b941704a7f713e298185c26cde4d9e4b973"
   integrity sha512-2WCNdE3Qd6Fwg9+4BpbATUxCLcouF6YRY7K+J36KJ4l3y+tWN6XCqAC4DuoGblAAbb2sLkhEDp4FOlbOIot2Og==
 
+react-native-expo-metamap-sdk@^2.7.7:
+  version "2.7.7"
+  resolved "https://registry.yarnpkg.com/react-native-expo-metamap-sdk/-/react-native-expo-metamap-sdk-2.7.7.tgz#db254fd92fbacb3fc6507a1288d6c9f9107744bb"
+  integrity sha512-qdBqYjzxA58CldM70p4Cm+z8Lqw/9s7LEtNqgmBCAnvr7QnnSQZsgU+RcvN0VJT5ril8nBPW8u8LTkJhE4LnVA==
+
 react-native-is-edge-to-edge@^1.1.6:
   version "1.2.1"
   resolved "https://registry.yarnpkg.com/react-native-is-edge-to-edge/-/react-native-is-edge-to-edge-1.2.1.tgz#64e10851abd9d176cbf2b40562f751622bde3358"
